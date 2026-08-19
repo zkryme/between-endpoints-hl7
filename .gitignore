@@ -1,0 +1,46 @@
+# Dependencies
+node_modules
+.pnpm-store
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Build
+dist
+.turbo
+.vite
+demo/dist
+demo/.vite
+
+# Testing
+coverage
+playwright-report
+test-results
+
+# Logs and OS
+*.log
+npm-debug.log*
+pnpm-debug.log*
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor
+.idea
+.vscode/*
+!.vscode/extensions.json
+*.swp
+*.swo
+
+# TypeScript
+*.tsbuildinfo
+
+# Never commit real patient data or production messages
+*.phi
+*.phi.*
+production-messages/
+patient-data/
+secrets/
+credentials.json
