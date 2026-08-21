@@ -2,7 +2,7 @@
 
 Open-source, privacy-first **HL7 v2** tooling for healthcare interoperability.
 
-This is the **only** canonical HL7 implementation for [Between Endpoints](https://between-endpoints.vercel.app). The production website is a **separate private repository** and is **not** open source.
+This is the **only** canonical HL7 implementation for [Between Endpoints](https://www.betweenendpoints.com/). The production website is a **separate private repository** and is **not** open source.
 
 ```text
 HL7
